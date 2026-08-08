@@ -24,54 +24,60 @@
 
   <text x="55" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">name</text>
   <text x="100" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">: </text>
-  <text x="115" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">
+  <text x="115" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
     "Hariraj K",
     <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="0.4s"/>
   </text>
 
   <text x="55" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">role</text>
   <text x="100" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">: </text>
-  <text x="115" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">
+  <text x="115" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
     "Software Engineer",
     <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="1.0s"/>
   </text>
 
   <text x="55" y="180" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">stack</text>
-  <text x="100" y="180" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">
+  <text x="100" y="180" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3" opacity="0">
     : [
     <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="1.6s"/>
   </text>
 
-  <text x="70" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">"Java",</text>
-  <text x="130" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">"Python",</text>
-  <text x="200" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">
+  <text x="70" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Java",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.2s"/>
+  </text>
+  <text x="130" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Python",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.2s"/>
+  </text>
+  <text x="200" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
     "React",
     <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.2s"/>
   </text>
 
-  <text x="70" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">"Node.js",</text>
-  <text x="145" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">"Spring Boot",</text>
-  <text x="240" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff">
+  <text x="70" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Node.js",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.8s"/>
+  </text>
+  <text x="145" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Spring Boot",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.8s"/>
+  </text>
+  <text x="240" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
     "AI/ML"
     <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.8s"/>
   </text>
 
-  <text x="55" y="248" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">
+  <text x="55" y="248" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3" opacity="0">
     ];
     <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="3.4s"/>
   </text>
 
-  <rect x="65" y="236" width="7" height="14" fill="#58a6ff">
+  <rect x="270" y="216" width="7" height="13" fill="#58a6ff" opacity="0">
     <animate attributeName="opacity" values="0;1;0" dur="0.8s" repeatCount="indefinite" begin="4.2s"/>
   </rect>
 
   <line x1="38" y1="258" x2="662" y2="258" stroke="#21262d" stroke-width="1"/>
 
   <text x="350" y="278" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="10" fill="#484f58" text-anchor="middle">Hhari1234 · CodeForge AI · AI Code Reviewer · HouseHunt</text>
-
-  <style>
-    @keyframes cursorBlink { 0%,100%{opacity:0} 50%{opacity:1} }
-    .cursorBlink { animation: cursorBlink 0.7s step-end infinite; }
-  </style>
-  <rect x="65" y="236" width="2" height="12" fill="#58a6ff" class="cursorBlink"/>
 </svg>

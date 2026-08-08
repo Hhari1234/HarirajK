@@ -29,16 +29,19 @@
     <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite" begin="0.5s"/>
   </text>
 
-  <style>
-    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
-    .blink { animation: blink 1.2s ease-in-out infinite; }
-    @keyframes slide { 0%{transform:translateX(-20px);opacity:0} 50%{opacity:0.5} 100%{transform:translateX(20px);opacity:0} }
-    .slide { animation: slide 3s ease-in-out infinite; }
-  </style>
+  <circle cx="80" cy="80" r="2.5" fill="#58a6ff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="620" cy="80" r="2.5" fill="#bc8cff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite" begin="0.6s"/>
+  </circle>
 
-  <circle cx="80" cy="80" r="2.5" fill="#58a6ff" class="blink"/>
-  <circle cx="620" cy="80" r="2.5" fill="#bc8cff" class="blink" style="animation-delay:0.6s"/>
-
-  <rect x="120" y="78" width="25" height="3" fill="#30363d" class="slide" rx="1.5"/>
-  <rect x="555" y="78" width="25" height="3" fill="#30363d" class="slide" style="animation-delay:1.5s" rx="1.5"/>
+  <rect x="120" y="78" width="25" height="3" fill="#30363d" rx="1.5">
+    <animate attributeName="opacity" values="0;0.5;0" dur="3s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="-20,0;0,0;20,0" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="555" y="78" width="25" height="3" fill="#30363d" rx="1.5">
+    <animate attributeName="opacity" values="0;0.5;0" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+    <animateTransform attributeName="transform" type="translate" values="20,0;0,0;-20,0" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+  </rect>
 </svg>

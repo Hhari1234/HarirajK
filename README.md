@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Hariraj K - Software Engineer" />
+  <img src="./assets/hero.svg" alt="Hariraj K - Software Engineer" style="max-width: 100%; height: auto;" />
 </div>
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="Animated Terminal" />
+  <img src="./assets/terminal.svg" alt="Developer Terminal Profile" style="max-width: 100%; height: auto;" />
 </div>
 
 <div align="center">
-  <img src="./assets/coding.svg" alt="Coding Banner" />
+  <img src="./assets/coding.svg" alt="Code Snippet Banner" style="max-width: 100%; height: auto;" />
 </div>
 
 ## About Me
@@ -46,29 +46,25 @@ Software Engineer focused on building reliable full-stack applications, scalable
 ## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hhari1234&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=Hhari1234&theme=dark&hide_border=true" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hhari1234&theme=dark&hide_border=true&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Hhari1234&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" style="max-width: 100%; height: auto;" />
+  <img src="https://streak-stats.demolab.com/?user=Hhari1234&theme=dark&hide_border=true" alt="GitHub Streak" style="max-width: 100%; height: auto;" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hhari1234&theme=dark&hide_border=true&layout=compact" alt="Top Languages" style="max-width: 100%; height: auto;" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hhari1234&theme=dark&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hhari1234&theme=dark&hide_border=true" alt="Contribution Graph" style="max-width: 100%; height: auto;" />
 </div>
-
-## Contribution Activity
-
-Consistently active on GitHub — building projects, contributing code, and exploring new technologies. The activity graph above reflects real contribution patterns.
 
 ## Featured Projects
 
 <div align="center">
-  <img src="./assets/projects.svg" alt="Featured Projects" />
+  <img src="./assets/projects.svg" alt="Featured Projects" style="max-width: 100%; height: auto;" />
 </div>
 
 ## Experience
 
 <div align="center">
-  <img src="./assets/experience.svg" alt="Experience" />
+  <img src="./assets/experience.svg" alt="Experience" style="max-width: 100%; height: auto;" />
 </div>
 
 ## Education
@@ -84,36 +80,28 @@ Studied software engineering principles, full-stack development, AI/ML, and mode
 - **Full Stack Developer (MERN Stack)** — SmartBridge / MongoDB Smart Internz
 - **Data Science** — VIT SCORE Department
 
-## Currently Building
-
-- 🤖 AI-powered developer tools and automation workflows
-- 🚀 Full-stack applications with modern architectures
-- ⚙️ Backend systems and REST API design
-- ☁️ Cloud and DevOps projects with Docker and CI/CD
-- 📚 Improving DSA and system design knowledge
-
 ## Engineering Philosophy
 
 ```
 Build → Break → Debug → Improve → Repeat
 ```
 
-Every bug is a lesson. Every refactor is progress. Every system is an opportunity to build something better.
+Focused on writing production-grade code, understanding system behavior under failure, and iterating toward robust solutions.
 
 ## Let's Connect
 
 <div align="center">
   <a href="https://github.com/Hhari1234">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" style="max-width: 100%; height: auto;" />
   </a>
   <a href="https://www.linkedin.com/in/hariraj-k-63735b261/">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" style="max-width: 100%; height: auto;" />
   </a>
   <a href="https://hariraj-portfolio-3hvj.vercel.app/">
-    <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" />
+    <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" style="max-width: 100%; height: auto;" />
   </a>
 </div>
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Footer" />
+  <img src="./assets/footer.svg" alt="Footer" style="max-width: 100%; height: auto;" />
 </div>
