@@ -1,0 +1,119 @@
+<div align="center">
+  <img src="./assets/hero.svg" alt="Hariraj K - Software Engineer" />
+</div>
+
+<div align="center">
+  <img src="./assets/terminal.svg" alt="Animated Terminal" />
+</div>
+
+<div align="center">
+  <img src="./assets/coding.svg" alt="Coding Banner" />
+</div>
+
+## About Me
+
+Software Engineer focused on building reliable full-stack applications, scalable backend systems, and AI-powered developer tools. Experienced in Java, Python, React, Node.js, and Spring Boot, with exposure to Docker, Linux, CI/CD, and test automation.
+
+- 🎓 **Integrated M.Tech Software Engineering** — VIT Vellore
+- 💼 **Software Engineering Intern** — Nokia
+- 🧠 Interested in **AI/ML**, **Backend Engineering**, **Cloud**, **DevOps**, and **Developer Tools**
+- 🔭 Currently building AI-powered tools and modern full-stack systems
+- 🌱 Always learning, always shipping
+
+## Tech Stack
+
+### Languages
+![Languages](https://skillicons.dev/icons?i=java,python,c,cpp,js,sql)
+
+### Frontend
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react)
+
+### Backend
+![Backend](https://skillicons.dev/icons?i=nodejs,express,spring)
+
+### Databases
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql)
+
+### AI & Data
+![AI Data](https://skillicons.dev/icons?i=python,pandas,numpy)
+
+### DevOps & Tools
+![DevOps](https://skillicons.dev/icons?i=git,github,docker,linux,jenkins,githubactions,sonarqube)
+
+### Testing
+![Testing](https://skillicons.dev/icons?i=selenium,playwright,pytest)
+
+## GitHub Statistics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Hhari1234&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Hhari1234&theme=dark&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hhari1234&theme=dark&hide_border=true&layout=compact" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hhari1234&theme=dark&hide_border=true" alt="Contribution Graph" />
+</div>
+
+## Contribution Activity
+
+Consistently building, learning, and contributing. The activity graph above reflects real GitHub contribution patterns.
+
+## Featured Projects
+
+<div align="center">
+  <img src="./assets/projects.svg" alt="Featured Projects" />
+</div>
+
+## Experience
+
+<div align="center">
+  <img src="./assets/experience.svg" alt="Experience" />
+</div>
+
+## Education
+
+### Integrated M.Tech Software Engineering
+**VIT Vellore**
+
+Studied software engineering principles, full-stack development, AI/ML, and modern development practices.
+
+## Certifications
+
+- **Azure AI Fundamentals** — Microsoft
+- **Full Stack Developer (MERN Stack)** — SmartBridge / MongoDB Smart Internz
+- **Data Science** — VIT SCORE Department
+
+## Currently Building
+
+- 🤖 AI-powered developer tools and automation workflows
+- 🚀 Full-stack applications with modern architectures
+- ⚙️ Backend systems and REST API design
+- ☁️ Cloud and DevOps projects with Docker and CI/CD
+- 📚 Improving DSA and system design knowledge
+
+## Engineering Philosophy
+
+```
+Build → Break → Debug → Improve → Repeat
+```
+
+Every bug is a lesson. Every refactor is progress. Every system is an opportunity to build something better.
+
+## Let's Connect
+
+<div align="center">
+  <a href="https://github.com/Hhari1234">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/hariraj-k-63735b261/">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://hariraj-portfolio-3hvj.vercel.app/">
+    <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Footer" />
+</div>
