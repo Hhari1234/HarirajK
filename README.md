@@ -16,9 +16,9 @@ Software Engineer focused on building reliable full-stack applications, scalable
 
 - 🎓 **Integrated M.Tech Software Engineering** — VIT Vellore
 - 💼 **Software Engineering Intern** — Nokia
-- 🧠 Interested in **AI/ML**, **Backend Engineering**, **Cloud**, **DevOps**, and **Developer Tools**
-- 🔭 Currently building AI-powered tools and modern full-stack systems
-- 🌱 Always learning, always shipping
+- 🧠 Focused on **AI/ML**, **Backend Engineering**, **Cloud**, **DevOps**, and **Developer Tools**
+- 🔭 Building AI-powered tools and modern full-stack systems
+- 🌱 Continuously improving system design and software architecture skills
 
 ## Tech Stack
 
@@ -57,7 +57,7 @@ Software Engineer focused on building reliable full-stack applications, scalable
 
 ## Contribution Activity
 
-Consistently building, learning, and contributing. The activity graph above reflects real GitHub contribution patterns.
+Consistently active on GitHub — building projects, contributing code, and exploring new technologies. The activity graph above reflects real contribution patterns.
 
 ## Featured Projects
 

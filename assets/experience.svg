@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300">
   <defs>
     <linearGradient id="expBg" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
@@ -10,41 +10,34 @@
     </linearGradient>
   </defs>
 
-  <rect width="800" height="340" fill="url(#expBg)" rx="10"/>
+  <rect width="700" height="300" fill="url(#expBg)" rx="10"/>
 
-  <rect x="15" y="15" width="770" height="310" fill="none" stroke="#21262d" stroke-width="1" rx="8"/>
+  <rect x="15" y="15" width="670" height="270" fill="none" stroke="#21262d" stroke-width="1" rx="8"/>
 
-  <text x="400" y="55" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="20" font-weight="600" fill="#e6edf3" text-anchor="middle">Experience</text>
+  <text x="350" y="50" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="middle">Experience</text>
 
-  <line x1="100" y1="75" x2="700" y2="75" stroke="#21262d" stroke-width="1"/>
+  <line x1="80" y1="68" x2="620" y2="68" stroke="#21262d" stroke-width="1"/>
 
-  <rect x="50" y="100" width="700" height="180" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="8"/>
+  <rect x="40" y="85" width="620" height="160" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="8"/>
 
-  <rect x="50" y="100" width="8" height="180" fill="url(#timelineGrad)" rx="4"/>
+  <rect x="40" y="85" width="6" height="160" fill="url(#timelineGrad)" rx="3">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </rect>
 
-  <circle cx="54" cy="130" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="2">
-    <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
+  <circle cx="43" cy="110" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2">
+    <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
   </circle>
 
-  <text x="80" y="130" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Software Engineering Intern</text>
-  <text x="80" y="152" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="12" fill="#58a6ff">Nokia</text>
+  <text x="65" y="110" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Software Engineering Intern</text>
+  <text x="65" y="130" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#58a6ff">Nokia</text>
 
-  <text x="80" y="180" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="12" fill="#8b949e">• Developed and tested software components using Java</text>
-  <text x="80" y="200" font-family="'Segoe UI', Tahoma, Verdana, sans-serif" font-size="12" fill="#8b949e">• Improved code quality with SonarQube and JaCoCo</text>
-  <text x="80" y="220" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="12" fill="#8b949e">• Automated testing with Selenium and Playwright</text>
-  <text x="80" y="240" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="12" fill="#8b949e">• Containerized applications using Docker and Linux</text>
+  <text x="65" y="155" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">• Developed and tested software components using Java</text>
+  <text x="65" y="175" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">• Improved code quality with SonarQube and JaCoCo</text>
+  <text x="65" y="195" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">• Automated testing with Selenium and Playwright</text>
+  <text x="65" y="215" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">• Containerized applications using Docker and Linux</text>
 
-  <line x1="50" y1="290" x2="750" y2="290" stroke="#21262d" stroke-width="1"/>
+  <line x1="40" y1="255" x2="660" y2="255" stroke="#21262d" stroke-width="1"/>
 
-  <text x="400" y="320" font-family="'Fira Code', 'Courier New', monospace" font-size="11" fill="#484f58" text-anchor="middle">Building reliable software, one commit at a time.</text>
-
-  <style>
-    @keyframes timelineGlow {
-      0%, 100% { stroke-opacity: 0.4; }
-      50% { stroke-opacity: 0.9; }
-    }
-    .timelineGlow { animation: timelineGlow 3s ease-in-out infinite; }
-  </style>
-  <rect x="50" y="100" width="8" height="180" fill="url(#timelineGrad)" class="timelineGlow" rx="4"/>
+  <text x="350" y="280" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#484f58" text-anchor="middle">Building reliable software, one commit at a time.</text>
 </svg>
